@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="./assets/sakura-banner.png" width="100%" alt="Sakura Fantasy Banner"/>
+
+### 🌸 Developer • Gamer • Dreamer
+
+*Building cool things, one commit at a time.*
+
+</div>
+
 
 <!-- 🌸 SAKURA REALM | GITHUB PROFILE -->
 
