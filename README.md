@@ -1,162 +1,163 @@
-<!-- ========================= BANNER ========================= -->
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0F172A,35:2563EB,70:06B6D4,100:22D3EE&text=Nirav%20Nimavat&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Computer%20Science%20Student&descAlignY=60"/>
+<!-- ================= PROFILE HEADER ================= -->
+
+<div align="center">
+
+# Hey, I'm Nirav Nimavat 👋
+
+### Computer Engineering Student | Aspiring Software Developer
+
+Building practical applications, learning new technologies,
+and turning ideas into working projects.
+
+<p>
+  <a href="https://github.com/nirav-tech-4806">
+    <img src="https://komarev.com/ghpvc/?username=nirav-tech-4806&label=Profile%20Views&color=6C63FF&style=flat" alt="Profile views"/>
+  </a>
 </p>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Full+Stack+Developer;PHP+%7C+Flutter+%7C+MySQL;Always+Learning+Something+New+🚀;Building+Real+World+Projects"/>
+</div>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing **B.Tech in Computer Engineering** at Marwadi University, Rajkot.
+- 📚 Completed **Diploma in Computer Engineering** from Darshan University.
+- 💻 Interested in Software Development and Web Development.
+- 🚀 Building practical projects and improving my programming skills.
+- 🌱 Currently learning, experimenting, and exploring new technologies.
+- 🤝 Open to collaboration, internships, and learning opportunities.
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=php,java,dart,js" alt="Programming languages"/>
 </p>
 
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=nirav-tech-4806&label=Profile%20Views&color=0E75B6&style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/followers/nirav-tech-4806?style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/stars/nirav-tech-4806?style=for-the-badge"/>
-
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind" alt="Web development"/>
 </p>
 
----
-
-# 👋 About Me
-
-💙 Hi, I'm **Nirav Nimavat**
-
-🎓 Computer Science Student
-
-💻 Full Stack Developer
-
-📱 Flutter Enthusiast
-
-🗄️ Database Developer
-
-🚀 Passionate about building software that solves real-world problems.
-
-🌱 Constantly learning new technologies and improving my development skills.
-
----
-
-# 🚧 Currently Working On
-
-| 🚀 Project | Status |
-|------------|--------|
-| 🏢 HR Management System | 🔥 Active Development |
-| 🍔 Restaurant Ordering System | 🔥 Active Development |
-| 📱 Flutter Applications | 📚 Learning & Building |
-| 🌐 Personal Portfolio | ✨ Improving UI & UX |
-
----
-
-# ⚡ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,php,mysql,c,python,dart,flutter,git,github,vscode"/>
-
+### Database & Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma" alt="Development tools"/>
 </p>
 
----
-
-# 🚀 Featured Projects
-
-### 🏢 HR Management System
-Complete HRMS with employee management, attendance, leave management, projects, tasks, and document handling.
-
----
-
-### 🎁 Gift Store Management System
-Dynamic gift store with categories, shopping cart, admin dashboard, and user management.
-
----
-
-### 🍔 Restaurant Ordering System
-Food ordering platform with menu management, billing, and admin dashboard.
-
----
-
-### 🌐 Developer Portfolio
-Modern portfolio website showcasing projects, skills, and experience.
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nirav-tech-4806&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirav-tech-4806&layout=compact&theme=tokyonight&hide_border=true"/>
-
+### Frameworks & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter"/>
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+<!-- ================= FEATURED PROJECTS ================= -->
 
-<p align="center">
+## 🚀 Featured Projects
 
-<img src="https://streak-stats.demolab.com?user=nirav-tech-4806&theme=tokyonight&hide_border=true"/>
+### 1. HR Management System
 
-</p>
+A web-based Human Resource Management System designed to manage employee information and workplace operations.
 
----
+**Key Features**
+- HR Admin and Employee roles.
+- Authentication and role-based access.
+- Employee management.
+- Attendance and leave management.
+- Project and task management.
+- Document management and notifications.
 
-# 🏆 GitHub Trophies
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript, Bootstrap 5.
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nirav-tech-4806&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/nirav-tech-4806/nirav-tech-4806/output/github-contribution-grid-snake.svg"/>
-
-</p>
+🔗 [View Repository](https://github.com/nirav-tech-4806/HR_Mengment)
 
 ---
 
-# 🌐 Connect With Me
+### 2. Customizable Gift Store
 
-<p align="center">
+A dynamic e-commerce website that allows customers to explore and personalize gifts.
 
-<a href="mailto:niravnimavat01@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail"/>
+**Key Features**
+- Product browsing and categories.
+- Customizable gift options.
+- Personalized text and font styling.
+- Product customization preview.
+- Shopping cart functionality.
+- User and admin functionality.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+
+🔗 [View Repository](https://github.com/nirav-tech-4806/CutomizableGiftStore_00)
+
+---
+
+### 3. Developer Portfolio
+
+A personal portfolio website created to showcase my skills, projects, and development journey.
+
+**Key Features**
+- Personal introduction.
+- Skills and technologies.
+- Project showcase.
+- Contact information.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+🔗 [View GitHub Profile](https://github.com/nirav-tech-4806)
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nirav-tech-4806&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirav-tech-4806&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=nirav-tech-4806&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/nirav-tech-4806">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://in.linkedin.com/in/nirav-nimavat-733a41279">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<!-- Replace YOUR_LINKEDIN_USERNAME with your actual LinkedIn username -->
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-</p>
+</div>
 
 ---
 
-# 💡 Quote
+<div align="center">
 
-<p align="center">
+### 💡 "Learning every day. Building step by step. Growing continuously."
 
-> **"Code. Learn. Build. Repeat."**
+**Thanks for visiting my profile!**
 
-</p>
-
----
-
-<p align="center">
-
-⭐ If you like my work, consider following me and checking out my repositories.
-
-</p>
-
-<p align="center">
-
-Made with ❤️ by <b>Nirav Nimavat</b>
-
-</p>
+</div>
