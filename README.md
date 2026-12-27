@@ -1,154 +1,139 @@
 
-<!-- ================= PROFILE HEADER ================= -->
+<!-- 🌸 SAKURA REALM | GITHUB PROFILE -->
 
 <div align="center">
 
-# Hey, I'm Nirav Nimavat 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17153B,40:4B287A,75:9B5DE5,100:E7A1C5&height=220&section=header&text=Nirav%20Nimavat&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Gamer%20%7C%20Dreamer&descAlignY=58&descSize=18" width="100%"/>
 
-### Computer Engineering Student | Aspiring Software Developer
+### 🌸 Welcome to my little corner of GitHub 🌸
 
-Building practical applications, learning new technologies,
-and turning ideas into working projects.
+*Exploring technology, building projects, and enjoying the journey.*
 
-<p>
-  <a href="https://github.com/nirav-tech-4806">
-    <img src="https://komarev.com/ghpvc/?username=nirav-tech-4806&label=Profile%20Views&color=6C63FF&style=flat" alt="Profile views"/>
-  </a>
-</p>
+🎮 Gamer at heart | 💻 Developer in progress | 🌸 Fantasy world enthusiast
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/nirav-tech-4806)
+[![Profile Views](https://komarev.com/ghpvc/?username=nirav-tech-4806&style=for-the-badge&color=9B5DE5)](https://github.com/nirav-tech-4806)
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+## 🌙 A Little About Me
 
-## 👨‍💻 About Me
+Hey! I'm Nirav, a Computer Engineering student who enjoys coding, exploring technology, and creating things.
 
-- 🎓 Pursuing **B.Tech in Computer Engineering** at Marwadi University, Rajkot.
-- 📚 Completed **Diploma in Computer Engineering** from Darshan University.
-- 💻 Interested in Software Development and Web Development.
-- 🚀 Building practical projects and improving my programming skills.
-- 🌱 Currently learning, experimenting, and exploring new technologies.
-- 🤝 Open to collaboration, internships, and learning opportunities.
-
----
-
-<!-- ================= TECH STACK ================= -->
-
-## 🛠️ Technologies & Tools
-
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=php,java,dart,js" alt="Programming languages"/>
-</p>
-
-### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind" alt="Web development"/>
-</p>
-
-### Database & Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma" alt="Development tools"/>
-</p>
-
-### Frameworks & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter"/>
-</p>
+- 🎓 B.Tech Computer Engineering student at **Marwadi University**.
+- 📚 Diploma in Computer Engineering graduate from **Darshan University**.
+- 💻 Interested in web development and software development.
+- 🎮 Love gaming, fantasy worlds, and exploring new adventures.
+- 🌸 Big fan of sakura trees and peaceful fantasy aesthetics.
+- 🚀 Always learning something new and working on projects.
 
 ---
 
-<!-- ================= FEATURED PROJECTS ================= -->
+## ⚔️ My Tech Arsenal
 
-## 🚀 Featured Projects
+| Category | Technologies |
+|---|---|
+| Languages | PHP, Java, JavaScript, Dart |
+| Frontend | HTML, CSS, Bootstrap, Tailwind CSS |
+| Backend | PHP |
+| Database | MySQL |
+| Frameworks | Flutter |
+| Tools | Git, GitHub, VS Code, Figma |
 
-### 1. HR Management System
+<div align="center">
 
-A web-based Human Resource Management System designed to manage employee information and workplace operations.
+<img src="https://skillicons.dev/icons?i=php,java,js,dart,html,css,bootstrap,tailwind,mysql,flutter,git,github,vscode,figma&theme=dark" />
 
-**Key Features**
-- HR Admin and Employee roles.
+</div>
+
+---
+
+## 🏯 My Featured Projects
+
+### 🛡️ 01. HR Management System
+
+A web-based application designed to manage employee information and workplace operations.
+
+**Features**
+- Admin and Employee roles.
 - Authentication and role-based access.
-- Employee management.
-- Attendance and leave management.
+- Employee and attendance management.
+- Leave management.
 - Project and task management.
 - Document management and notifications.
 
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript, Bootstrap 5.
+**Tech:** PHP • MySQL • Bootstrap 5 • JavaScript
 
-🔗 [View Repository](https://github.com/nirav-tech-4806/HR_Mengment)
+[⚔️ Explore Repository](https://github.com/nirav-tech-4806/HR_Mengment)
+
+*Currently improving frontend integration and completing remaining modules.*
 
 ---
 
-### 2. Customizable Gift Store
+### 🌸 02. Customizable Gift Store
 
-A dynamic e-commerce website that allows customers to explore and personalize gifts.
+A dynamic e-commerce website where customers can explore and personalize gifts.
 
-**Key Features**
+**Features**
 - Product browsing and categories.
-- Customizable gift options.
-- Personalized text and font styling.
+- Custom text personalization.
+- Font and colour customization.
 - Product customization preview.
-- Shopping cart functionality.
+- Shopping cart.
 - User and admin functionality.
 
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+**Tech:** PHP • MySQL • HTML • CSS • JavaScript
 
-🔗 [View Repository](https://github.com/nirav-tech-4806/CutomizableGiftStore_00)
-
----
-
-### 3. Developer Portfolio
-
-A personal portfolio website created to showcase my skills, projects, and development journey.
-
-**Key Features**
-- Personal introduction.
-- Skills and technologies.
-- Project showcase.
-- Contact information.
-
-**Technologies:** HTML, CSS, JavaScript.
-
-🔗 [View GitHub Profile](https://github.com/nirav-tech-4806)
+[🌸 Explore Repository](https://github.com/nirav-tech-4806/CutomizableGiftStore_00)
 
 ---
 
-<!-- ================= GITHUB STATISTICS ================= -->
+### 🎨 03. Developer Portfolio
 
-## 📊 GitHub Statistics
+My personal space to showcase my skills, projects, and development journey.
+
+**Tech:** HTML • CSS • JavaScript
+
+<!-- Replace the link below with your actual portfolio repository URL -->
+[🚀 Explore Portfolio](https://github.com/nirav-tech-4806)
+
+---
+
+## 📊 My GitHub Journey
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nirav-tech-4806&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nirav-tech-4806&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirav-tech-4806&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirav-tech-4806&layout=compact&theme=tokyonight&hide_border=true" />
 
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=nirav-tech-4806&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=nirav-tech-4806&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+## 🎮 Beyond the Code
 
-## 🌐 Connect With Me
+When I'm not coding, you'll probably find me:
+
+- 🎮 Playing games and exploring fantasy worlds.
+- 🌸 Admiring beautiful cherry blossom landscapes.
+- 🎧 Listening to music.
+- 💡 Thinking about new ideas and projects.
+
+---
+
+## 🌌 Find Me Around the Internet
 
 <div align="center">
 
-<a href="https://github.com/nirav-tech-4806">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github)](https://github.com/nirav-tech-4806)
 
-<!-- Replace YOUR_LINKEDIN_USERNAME with your actual LinkedIn username -->
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+<!-- Replace with your actual LinkedIn profile -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 
 </div>
 
@@ -156,8 +141,12 @@ A personal portfolio website created to showcase my skills, projects, and develo
 
 <div align="center">
 
-### 💡 "Learning every day. Building step by step. Growing continuously."
+### 🌸 Every great adventure starts with a single step.
 
-**Thanks for visiting my profile!**
+*Keep learning. Keep building. Keep exploring.*
+
+**Thanks for visiting my realm!** 💜
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17153B,40:4B287A,75:9B5DE5,100:E7A1C5&height=120&section=footer" width="100%"/>
 
 </div>
